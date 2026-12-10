@@ -1,0 +1,411 @@
+Age,Education,Marital_Status,Income,Total_Spending,Recency,Segment,Response,Predicted_Response,Predicted_Prob
+31,Graduation,Together,78687.0,2130,13,High-Value VIPs,1,1,0.9301
+61,Graduation,Single,40464.0,630,78,Mid-Tier Families,0,0,0.261
+43,PhD,Married,42403.0,42,18,Budget Browsers,0,1,0.5675
+24,Graduation,Single,96843.0,1544,60,High-Value VIPs,1,1,0.8932
+54,PhD,Single,76045.0,1323,78,High-Value VIPs,0,0,0.3499
+34,Graduation,Married,41850.0,96,51,Budget Browsers,0,0,0.2074
+44,Graduation,Widow,66731.0,1029,33,Mid-Tier Families,0,1,0.7276
+47,2n Cycle,Together,30753.0,81,85,Budget Browsers,0,0,0.012
+33,2n Cycle,Married,56337.0,724,25,Mid-Tier Families,1,1,0.758
+49,2n Cycle,Together,71488.0,559,87,High-Value VIPs,0,0,0.0681
+39,2n Cycle,Divorced,67893.0,995,31,Mid-Tier Families,0,1,0.575
+28,Graduation,Divorced,41411.0,139,11,Budget Browsers,0,1,0.5584
+38,2n Cycle,Together,26326.0,18,12,Budget Browsers,0,0,0.1083
+54,Graduation,Together,70971.0,1825,28,Mid-Tier Families,1,1,0.9735
+51,PhD,Married,81300.0,1241,17,Mid-Tier Families,1,1,0.9062
+58,2n Cycle,Divorced,31395.0,64,80,Budget Browsers,0,0,0.08
+57,Graduation,Married,71113.0,835,95,Mid-Tier Families,0,0,0.0302
+63,Basic,Married,26997.0,434,89,Budget Browsers,0,0,0.07
+23,Master,Single,90638.0,2525,29,High-Value VIPs,1,1,0.836
+43,Graduation,Married,64722.0,805,47,Mid-Tier Families,0,0,0.1145
+25,PhD,Single,33996.0,71,46,Budget Browsers,0,0,0.482
+35,Master,Divorced,33462.0,54,78,Budget Browsers,0,0,0.307
+63,Graduation,Single,60689.0,639,23,Mid-Tier Families,0,0,0.2295
+30,Graduation,Together,35196.0,497,68,Budget Browsers,0,1,0.5197
+35,Master,Together,62499.0,222,0,Mid-Tier Families,0,0,0.4566
+54,PhD,Married,65695.0,656,50,Mid-Tier Families,0,0,0.0605
+35,Basic,Single,20194.0,47,64,Budget Browsers,0,0,0.2629
+60,Graduation,Married,38998.0,54,92,Budget Browsers,0,0,0.0625
+28,Master,Married,28072.0,47,10,Budget Browsers,0,1,0.5597
+39,Graduation,Together,22280.0,13,85,Budget Browsers,0,0,0.0984
+34,Graduation,Single,81741.0,1572,75,High-Value VIPs,0,1,0.6456
+39,Graduation,Married,37085.0,61,65,Budget Browsers,0,0,0.0267
+29,2n Cycle,Married,23148.0,37,83,Budget Browsers,0,0,0.0222
+39,Master,Married,37368.0,30,4,Budget Browsers,0,1,0.5093
+41,Master,Married,38961.0,70,60,Budget Browsers,0,0,0.2307
+34,Master,Married,69661.0,834,80,High-Value VIPs,0,0,0.0286
+39,2n Cycle,Single,41658.0,72,30,Budget Browsers,0,0,0.3961
+40,PhD,Married,40344.0,218,48,Budget Browsers,0,0,0.115
+62,2n Cycle,Together,57247.0,232,50,Mid-Tier Families,0,0,0.0093
+28,Graduation,Married,83512.0,2157,31,High-Value VIPs,1,0,0.4758
+20,Graduation,Together,80685.0,1004,55,High-Value VIPs,0,0,0.4127
+28,Graduation,Single,26816.0,22,50,Budget Browsers,0,0,0.4647
+46,Graduation,Together,77382.0,1121,36,High-Value VIPs,0,0,0.0459
+41,Graduation,Married,31814.0,83,73,Budget Browsers,0,0,0.2697
+30,Graduation,Married,90000.0,1479,91,High-Value VIPs,0,0,0.284
+57,Graduation,Married,43140.0,235,68,Budget Browsers,0,0,0.0566
+40,PhD,Married,61917.0,91,83,Budget Browsers,0,0,0.0342
+52,Graduation,Single,57967.0,468,39,Mid-Tier Families,0,0,0.3513
+43,Master,Divorced,44635.0,68,25,Budget Browsers,0,0,0.3939
+36,Basic,Together,24882.0,80,52,Budget Browsers,0,0,0.2218
+35,Master,Married,45057.0,50,80,Budget Browsers,0,0,0.0785
+38,Master,Single,60482.0,507,81,Mid-Tier Families,0,0,0.2647
+48,Master,Together,49618.0,129,77,Budget Browsers,0,0,0.1399
+58,Graduation,Married,62503.0,973,40,Mid-Tier Families,0,0,0.1456
+35,Basic,Together,24594.0,29,94,Budget Browsers,0,0,0.0092
+59,Master,Single,51124.0,43,79,Budget Browsers,0,0,0.0461
+38,PhD,Married,49544.0,404,0,Mid-Tier Families,0,1,0.8298
+49,Graduation,Married,59754.0,475,96,Mid-Tier Families,1,0,0.0514
+42,Graduation,Married,22063.0,55,43,Budget Browsers,0,0,0.2118
+59,Graduation,Together,65748.0,545,58,Mid-Tier Families,0,0,0.0143
+41,Graduation,Widow,42429.0,67,99,Budget Browsers,0,0,0.0271
+55,Graduation,Married,18690.0,60,77,Budget Browsers,0,0,0.1762
+65,PhD,Married,69098.0,2440,82,High-Value VIPs,0,1,0.8729
+36,PhD,Single,31626.0,86,12,Budget Browsers,1,1,0.9235
+58,Master,Married,62058.0,450,52,Mid-Tier Families,0,0,0.1385
+40,PhD,Single,30899.0,33,35,Budget Browsers,0,1,0.8467
+40,Graduation,Married,26751.0,11,26,Budget Browsers,0,0,0.2455
+57,PhD,Divorced,41437.0,32,5,Budget Browsers,0,1,0.8155
+39,2n Cycle,Married,37284.0,23,46,Budget Browsers,0,0,0.0581
+53,Graduation,Married,79410.0,1370,19,High-Value VIPs,0,0,0.2777
+67,Graduation,Together,70321.0,1376,6,High-Value VIPs,1,1,0.6809
+44,Master,Single,29548.0,29,52,Budget Browsers,0,0,0.4146
+37,Graduation,Married,54233.0,981,46,Mid-Tier Families,0,1,0.7471
+54,Master,Married,89058.0,850,18,High-Value VIPs,0,1,0.8515
+59,Graduation,Single,52224.5,450,95,Mid-Tier Families,0,0,0.0902
+42,Graduation,Married,36026.0,61,34,Budget Browsers,0,0,0.0604
+43,Graduation,Widow,30372.0,44,33,Budget Browsers,0,1,0.5235
+43,Graduation,Together,38590.0,22,65,Budget Browsers,0,0,0.2175
+30,Basic,Single,25707.0,21,18,Budget Browsers,0,0,0.332
+43,Graduation,Divorced,1730.0,8,65,Budget Browsers,0,1,0.842
+41,PhD,Divorced,35860.0,49,37,Budget Browsers,0,0,0.2033
+66,Master,Widow,78427.0,1930,36,High-Value VIPs,1,1,0.9639
+62,Master,Married,77027.0,1175,23,Mid-Tier Families,0,0,0.3204
+30,PhD,Married,70643.0,1828,66,High-Value VIPs,1,1,0.966
+55,Graduation,Together,57957.0,637,24,Mid-Tier Families,0,0,0.1483
+48,Graduation,Divorced,70287.0,1093,30,High-Value VIPs,1,1,0.6447
+30,Graduation,Married,38680.0,79,97,Budget Browsers,0,0,0.0958
+43,Master,Together,57420.0,322,22,Mid-Tier Families,0,0,0.2664
+37,Graduation,Married,22108.0,31,46,Budget Browsers,0,0,0.0268
+58,Graduation,Together,34633.0,15,31,Budget Browsers,0,0,0.0639
+57,Graduation,Married,73803.0,1528,61,Mid-Tier Families,1,1,0.7032
+44,Graduation,Single,61209.0,957,73,High-Value VIPs,0,0,0.4041
+30,Graduation,Married,55434.0,882,21,Mid-Tier Families,0,0,0.1367
+63,PhD,Married,78939.0,1507,57,High-Value VIPs,0,1,0.6086
+42,Graduation,Married,62710.0,606,53,Mid-Tier Families,0,0,0.0275
+64,Graduation,Together,60905.0,392,27,Mid-Tier Families,0,0,0.0381
+62,2n Cycle,Divorced,63998.0,1168,42,High-Value VIPs,1,0,0.4468
+39,2n Cycle,Together,46772.0,1048,88,Mid-Tier Families,0,0,0.2782
+69,PhD,Married,70356.0,1706,20,High-Value VIPs,0,1,0.9694
+64,Graduation,Together,34026.0,76,11,Budget Browsers,0,0,0.1453
+43,Graduation,Married,25721.0,34,75,Budget Browsers,1,0,0.1523
+33,Graduation,Single,41967.0,54,66,Budget Browsers,0,0,0.0562
+49,2n Cycle,Married,76800.0,641,33,High-Value VIPs,0,0,0.1203
+40,Master,Together,43018.0,133,46,Budget Browsers,0,0,0.0926
+52,PhD,Single,52597.0,578,69,Mid-Tier Families,0,0,0.1114
+41,Graduation,Married,52845.0,936,7,Mid-Tier Families,0,1,0.8902
+39,PhD,Married,40233.0,149,84,Budget Browsers,0,0,0.0338
+38,Graduation,Divorced,64892.0,902,77,Mid-Tier Families,0,0,0.0239
+65,PhD,Together,67911.0,976,63,Mid-Tier Families,0,0,0.0421
+36,Graduation,Single,30168.0,279,51,Budget Browsers,0,1,0.824
+41,Master,Married,54108.0,747,74,Mid-Tier Families,0,0,0.4113
+58,Graduation,Married,67131.0,976,72,Mid-Tier Families,0,0,0.0419
+59,PhD,Together,75261.0,1743,17,High-Value VIPs,1,1,0.942
+40,PhD,Married,78128.0,1264,89,High-Value VIPs,0,0,0.1094
+56,Graduation,Single,94472.0,1691,75,High-Value VIPs,0,0,0.3883
+35,2n Cycle,Divorced,13533.0,48,45,Budget Browsers,0,0,0.4033
+36,Master,Single,35544.0,67,77,Budget Browsers,0,0,0.2176
+55,Graduation,Together,71232.0,917,91,Mid-Tier Families,0,0,0.0238
+63,PhD,Together,69702.0,1039,8,Mid-Tier Families,0,1,0.6647
+39,2n Cycle,Together,34984.0,38,40,Budget Browsers,0,0,0.1442
+48,Graduation,Single,37070.0,433,30,Budget Browsers,1,0,0.4773
+47,PhD,Together,62981.0,1482,21,High-Value VIPs,0,1,0.6026
+45,Master,Married,42169.0,30,20,Budget Browsers,0,0,0.2217
+36,Graduation,Married,77583.0,1149,93,High-Value VIPs,0,0,0.0346
+59,Master,Divorced,70638.0,1334,69,High-Value VIPs,0,1,0.5488
+44,Graduation,Single,83273.0,1392,98,Mid-Tier Families,0,0,0.4185
+48,Master,Divorced,29435.0,180,11,Budget Browsers,1,1,0.9237
+32,PhD,Together,32313.0,159,60,Budget Browsers,0,1,0.5275
+56,PhD,Single,79761.0,605,32,Mid-Tier Families,0,0,0.2157
+57,Graduation,Married,47743.0,275,56,Budget Browsers,0,0,0.0696
+22,Basic,Single,15253.0,29,13,Budget Browsers,0,0,0.4134
+55,PhD,Divorced,68805.0,283,73,Mid-Tier Families,0,0,0.0554
+52,PhD,Widow,82571.0,1686,28,High-Value VIPs,0,1,0.7272
+52,Master,Single,59247.0,574,87,Mid-Tier Families,0,0,0.0236
+36,2n Cycle,Together,52513.0,1149,84,Mid-Tier Families,0,0,0.3882
+32,Graduation,Single,28567.0,46,57,Budget Browsers,0,0,0.3893
+34,Graduation,Single,30828.0,56,16,Budget Browsers,0,0,0.4478
+42,Graduation,Married,38988.0,348,90,Budget Browsers,0,0,0.035
+40,Master,Married,83891.0,816,24,High-Value VIPs,0,0,0.0628
+54,Master,Together,41275.0,61,33,Budget Browsers,0,0,0.022
+35,Graduation,Together,75507.0,1440,56,High-Value VIPs,0,0,0.3188
+44,PhD,Together,64413.0,279,27,Mid-Tier Families,0,0,0.2326
+56,PhD,Divorced,32173.0,22,0,Budget Browsers,0,0,0.404
+44,Graduation,Widow,31880.0,15,13,Budget Browsers,0,1,0.9185
+44,2n Cycle,Married,62466.0,889,13,Mid-Tier Families,0,0,0.0334
+28,PhD,Single,69867.0,925,30,High-Value VIPs,1,1,0.8404
+34,2n Cycle,Single,31859.0,48,3,Budget Browsers,0,1,0.5306
+41,2n Cycle,Married,35688.0,211,94,Budget Browsers,0,0,0.1096
+48,PhD,Single,7144.0,416,92,Mid-Tier Families,0,0,0.0349
+68,Graduation,Together,37760.0,317,20,Budget Browsers,0,0,0.4603
+48,Master,Single,43456.0,393,0,Mid-Tier Families,0,1,0.5151
+50,Graduation,Single,18701.0,44,95,Budget Browsers,0,0,0.0299
+33,2n Cycle,Married,35523.0,66,8,Budget Browsers,0,0,0.3955
+33,Basic,Married,34445.0,839,92,Mid-Tier Families,0,0,0.0847
+55,Graduation,Together,38285.0,10,96,Budget Browsers,0,0,0.002
+65,Graduation,Widow,70165.0,926,60,High-Value VIPs,0,0,0.23
+32,Master,Together,23661.0,23,46,Budget Browsers,0,0,0.1654
+23,Graduation,Married,42691.0,358,48,Mid-Tier Families,0,0,0.1543
+27,Graduation,Together,67605.0,938,84,High-Value VIPs,0,0,0.167
+46,Graduation,Together,58554.0,586,55,Mid-Tier Families,0,0,0.3843
+49,Graduation,Single,69263.0,568,14,Mid-Tier Families,0,0,0.3608
+45,Graduation,Divorced,69901.0,882,95,Mid-Tier Families,0,0,0.0704
+41,Graduation,Married,67432.0,1335,69,Mid-Tier Families,0,0,0.2855
+39,2n Cycle,Married,22212.0,69,49,Budget Browsers,0,0,0.0656
+33,PhD,Married,87171.0,1298,27,High-Value VIPs,0,1,0.7637
+42,Master,Single,49494.0,385,46,Budget Browsers,0,1,0.8147
+27,Master,Married,73395.0,397,94,High-Value VIPs,0,0,0.0487
+52,Graduation,Single,50785.0,114,27,Budget Browsers,0,0,0.3856
+65,Graduation,Divorced,49160.0,236,29,Budget Browsers,0,0,0.1493
+64,Graduation,Married,57045.0,454,40,Mid-Tier Families,0,0,0.0923
+43,PhD,Married,60491.0,1028,81,Mid-Tier Families,0,0,0.4027
+38,Graduation,Married,53858.0,915,50,Mid-Tier Families,0,0,0.2046
+45,PhD,Together,53374.0,1064,34,Mid-Tier Families,1,1,0.6923
+22,Graduation,Together,63207.0,1502,68,Mid-Tier Families,0,1,0.5049
+60,Graduation,Married,62820.0,976,51,High-Value VIPs,0,0,0.1996
+58,Master,Married,52973.0,1152,92,Mid-Tier Families,0,0,0.4296
+28,PhD,Married,45921.0,199,23,Budget Browsers,0,0,0.1979
+31,PhD,Together,70123.0,1727,27,High-Value VIPs,0,1,0.9328
+26,2n Cycle,Married,16248.0,57,77,Budget Browsers,0,0,0.0263
+40,PhD,Together,30351.0,46,19,Budget Browsers,1,1,0.7389
+37,PhD,Married,61996.0,1230,27,Mid-Tier Families,1,1,0.669
+60,Graduation,Divorced,79865.0,792,12,High-Value VIPs,0,0,0.3776
+53,PhD,Divorced,54959.0,1232,55,Mid-Tier Families,1,1,0.9133
+58,2n Cycle,Together,54342.0,177,74,Budget Browsers,0,0,0.0346
+32,Graduation,Married,65169.0,1189,23,High-Value VIPs,1,0,0.3858
+41,Graduation,Married,20895.0,45,24,Budget Browsers,0,1,0.6399
+41,Master,Married,27159.0,21,33,Budget Browsers,0,0,0.0536
+37,Graduation,Married,42014.0,436,56,Budget Browsers,1,1,0.6545
+40,PhD,Together,30351.0,46,19,Budget Browsers,0,1,0.7389
+55,PhD,Together,53537.0,93,17,Budget Browsers,0,0,0.2007
+42,PhD,Together,38887.0,42,17,Budget Browsers,0,0,0.4117
+50,PhD,Divorced,64140.0,1750,71,Mid-Tier Families,1,0,0.4272
+42,PhD,Together,62220.0,1226,55,Mid-Tier Families,1,1,0.8368
+49,Graduation,Together,33456.0,36,58,Budget Browsers,0,0,0.0191
+59,Graduation,Married,65210.0,731,25,Mid-Tier Families,0,0,0.1483
+60,PhD,Married,65324.0,544,0,Mid-Tier Families,0,0,0.2147
+63,Master,Single,58217.0,103,84,Budget Browsers,0,0,0.2452
+58,Graduation,Married,50387.0,525,91,Mid-Tier Families,0,0,0.0039
+52,Graduation,Married,83715.0,926,2,High-Value VIPs,0,0,0.1937
+39,Master,Together,22669.0,173,30,Budget Browsers,1,1,0.6683
+25,Graduation,Together,31928.0,72,5,Budget Browsers,0,0,0.2926
+65,Master,Married,36408.0,22,11,Budget Browsers,0,0,0.2012
+63,Graduation,Together,86610.0,1603,66,High-Value VIPs,0,0,0.4193
+61,Master,Married,65569.0,859,96,Mid-Tier Families,0,0,0.0561
+41,Graduation,Married,24639.0,44,3,Budget Browsers,0,0,0.096
+45,Graduation,Together,68695.0,1091,3,High-Value VIPs,0,0,0.2825
+46,Graduation,Married,64590.0,1338,98,High-Value VIPs,0,0,0.2633
+37,2n Cycle,Single,31878.0,70,7,Budget Browsers,0,0,0.0517
+46,Graduation,Married,19514.0,69,47,Budget Browsers,1,0,0.0779
+59,2n Cycle,Divorced,41769.0,521,31,Mid-Tier Families,0,0,0.4066
+26,Basic,Together,13724.0,58,43,Budget Browsers,0,0,0.3563
+34,Graduation,Divorced,81702.0,1633,98,High-Value VIPs,0,1,0.6519
+33,Graduation,Together,38547.0,22,49,Budget Browsers,0,0,0.2575
+53,Graduation,Divorced,27215.0,102,50,Budget Browsers,0,0,0.2764
+28,Graduation,Together,33235.0,70,71,Budget Browsers,0,0,0.0696
+39,Master,Married,92163.0,2086,25,High-Value VIPs,1,1,0.9774
+32,2n Cycle,Single,74116.0,2052,53,High-Value VIPs,0,0,0.4165
+45,Master,Single,62772.0,946,74,Mid-Tier Families,0,0,0.1339
+58,Master,Together,55249.0,130,81,Budget Browsers,0,0,0.0077
+55,2n Cycle,Divorced,78353.0,1576,51,Mid-Tier Families,0,0,0.379
+62,Master,Single,8820.0,35,52,Budget Browsers,0,0,0.2964
+33,2n Cycle,Single,24336.0,31,82,Budget Browsers,0,0,0.382
+49,PhD,Married,71322.0,1305,57,Mid-Tier Families,0,0,0.2408
+39,Master,Single,46098.0,120,86,Budget Browsers,0,1,0.5868
+67,PhD,Together,73059.0,1095,36,Mid-Tier Families,0,0,0.1092
+48,PhD,Together,28764.0,12,16,Budget Browsers,0,0,0.1457
+65,Graduation,Widow,72643.0,1429,60,High-Value VIPs,1,1,0.8599
+66,Graduation,Married,92344.0,1899,9,High-Value VIPs,0,1,0.9305
+64,PhD,Married,48699.0,40,90,Budget Browsers,0,0,0.0382
+30,Graduation,Single,52413.0,450,67,Mid-Tier Families,0,1,0.6208
+42,Master,Divorced,37760.0,54,54,Budget Browsers,0,0,0.4321
+30,Graduation,Married,27255.0,37,3,Budget Browsers,0,0,0.4142
+49,Master,Married,74806.0,965,1,Mid-Tier Families,0,1,0.811
+36,Graduation,Single,60199.0,18,49,Budget Browsers,0,0,0.0406
+64,Master,Widow,64866.0,556,9,Mid-Tier Families,0,1,0.6174
+46,Graduation,Married,63967.0,882,57,Mid-Tier Families,0,0,0.0222
+59,Graduation,Single,57959.0,868,71,Mid-Tier Families,0,0,0.1461
+37,Graduation,Divorced,82582.0,1617,54,High-Value VIPs,1,1,0.6044
+42,PhD,Single,55260.0,1139,81,Mid-Tier Families,0,1,0.9193
+39,PhD,Together,61905.0,231,2,Mid-Tier Families,0,0,0.3347
+56,Graduation,Married,61074.0,1102,37,Mid-Tier Families,0,1,0.7896
+48,Graduation,Single,86358.0,1722,78,Mid-Tier Families,0,1,0.8814
+43,Master,Married,34109.0,22,39,Budget Browsers,0,0,0.0373
+32,2n Cycle,Married,57937.0,683,56,Mid-Tier Families,0,0,0.0169
+37,Graduation,Together,46931.0,78,94,Budget Browsers,0,0,0.0061
+56,Graduation,Together,64961.0,1009,97,Mid-Tier Families,0,0,0.0706
+43,Graduation,Together,16626.0,68,76,Budget Browsers,0,0,0.0883
+67,Master,Together,77632.0,2252,73,High-Value VIPs,1,1,0.6311
+42,Master,Married,35641.0,178,11,Budget Browsers,1,1,0.6422
+44,Master,Divorced,55282.0,235,9,Budget Browsers,0,1,0.6063
+55,Graduation,Together,71367.0,777,24,High-Value VIPs,0,0,0.4018
+65,PhD,Divorced,35946.0,11,24,Budget Browsers,0,0,0.2829
+49,PhD,Married,84618.0,1672,96,High-Value VIPs,0,0,0.3247
+32,Master,Married,43815.0,79,53,Budget Browsers,0,0,0.347
+65,PhD,Single,26518.0,57,33,Budget Browsers,1,1,0.5646
+29,Master,Together,40101.0,415,73,Budget Browsers,0,0,0.4247
+41,Graduation,Married,25410.0,38,48,Budget Browsers,0,0,0.0755
+60,Graduation,Single,22507.0,570,67,Budget Browsers,0,1,0.7689
+48,PhD,Together,47472.0,75,39,Budget Browsers,0,0,0.1056
+25,Graduation,Single,46107.0,125,78,Budget Browsers,0,0,0.0984
+69,Master,Together,62847.0,1612,45,High-Value VIPs,0,1,0.7592
+42,2n Cycle,Married,70932.0,909,57,Mid-Tier Families,0,0,0.008
+53,Graduation,Single,82014.0,1511,48,High-Value VIPs,1,1,0.8839
+57,Graduation,Together,50116.0,66,68,Budget Browsers,0,0,0.0086
+32,Graduation,Together,40479.0,15,95,Budget Browsers,0,0,0.0282
+51,Graduation,Married,22419.0,162,74,Budget Browsers,0,0,0.2212
+37,Graduation,Married,72117.0,1073,34,Mid-Tier Families,0,0,0.3204
+67,PhD,Widow,68117.0,930,80,Mid-Tier Families,1,1,0.8859
+35,PhD,Together,27922.0,41,80,Budget Browsers,0,0,0.0367
+41,Graduation,Single,83917.0,1587,12,High-Value VIPs,1,1,0.9711
+57,PhD,Married,44155.0,46,24,Budget Browsers,0,0,0.1444
+49,Graduation,Married,59594.0,499,74,Mid-Tier Families,0,0,0.1109
+51,Graduation,Married,80124.0,1495,47,High-Value VIPs,0,0,0.1891
+52,PhD,Single,27238.0,57,39,Budget Browsers,0,1,0.5965
+65,Master,Married,62845.0,1178,3,Mid-Tier Families,0,1,0.8944
+49,Master,Widow,51390.0,353,54,Budget Browsers,0,1,0.6898
+57,Graduation,Married,23539.0,81,13,Budget Browsers,0,0,0.1402
+38,PhD,Married,51650.0,191,81,Budget Browsers,0,0,0.0216
+36,PhD,Together,34043.0,49,97,Budget Browsers,0,0,0.1438
+59,PhD,Single,49667.0,1396,35,Mid-Tier Families,1,1,0.9959
+37,2n Cycle,Together,20981.0,73,14,Budget Browsers,1,0,0.4531
+22,Graduation,Single,83528.0,1650,7,High-Value VIPs,1,1,0.8984
+39,Graduation,Single,56243.0,396,26,Mid-Tier Families,0,0,0.0848
+52,Graduation,Together,50127.0,320,88,Budget Browsers,0,0,0.0061
+38,Graduation,Married,46049.0,515,11,Mid-Tier Families,1,0,0.3117
+38,Graduation,Divorced,12571.0,53,86,Budget Browsers,0,0,0.1065
+68,Graduation,Married,78569.0,1736,14,High-Value VIPs,1,1,0.6539
+29,2n Cycle,Together,7500.0,100,98,Budget Browsers,0,0,0.1464
+49,PhD,Widow,54111.0,388,97,Mid-Tier Families,0,0,0.1329
+43,PhD,Widow,47111.0,1092,35,Mid-Tier Families,0,1,0.8094
+66,Graduation,Married,77142.0,990,54,High-Value VIPs,0,0,0.238
+29,Graduation,Single,22327.0,24,94,Budget Browsers,0,0,0.0979
+30,PhD,Single,42710.0,406,38,Budget Browsers,0,1,0.9681
+57,PhD,Married,82017.0,729,58,High-Value VIPs,1,1,0.5819
+43,Graduation,Married,66303.0,1286,56,Mid-Tier Families,0,0,0.256
+41,PhD,Married,54222.0,264,98,Mid-Tier Families,0,0,0.0128
+41,PhD,Divorced,35860.0,49,37,Budget Browsers,1,0,0.2033
+55,Graduation,Single,50664.0,561,64,Mid-Tier Families,0,1,0.6478
+51,Graduation,Single,49980.0,195,79,Budget Browsers,0,0,0.0468
+62,Graduation,Single,62307.0,160,94,Budget Browsers,0,0,0.0241
+66,Graduation,Married,42192.0,100,40,Budget Browsers,0,0,0.1444
+64,Graduation,Married,80763.0,1415,17,High-Value VIPs,1,1,0.8736
+63,Graduation,Together,40689.0,444,69,Budget Browsers,0,0,0.1236
+26,2n Cycle,Together,45204.0,114,93,Budget Browsers,0,0,0.0096
+52,2n Cycle,Together,82122.0,1382,89,High-Value VIPs,0,0,0.0467
+61,PhD,Married,55707.0,428,91,Mid-Tier Families,0,0,0.0077
+55,Master,Married,34242.0,15,25,Budget Browsers,0,0,0.0428
+28,Graduation,Single,39146.0,165,1,Budget Browsers,0,1,0.9165
+38,Master,Together,65104.0,1053,4,Mid-Tier Families,0,1,0.6052
+31,Graduation,Single,22148.0,49,16,Budget Browsers,0,0,0.4025
+49,2n Cycle,Divorced,64176.0,1826,52,Mid-Tier Families,0,1,0.9285
+46,Graduation,Single,36065.0,74,54,Budget Browsers,0,0,0.3114
+41,PhD,Together,20427.0,10,63,Budget Browsers,0,0,0.1407
+27,PhD,Single,74004.0,1658,5,High-Value VIPs,1,1,0.9762
+26,Graduation,Married,24645.0,17,16,Budget Browsers,0,1,0.6891
+56,Graduation,Divorced,35246.0,62,53,Budget Browsers,0,0,0.0732
+38,Graduation,Single,79941.0,984,72,High-Value VIPs,0,0,0.0613
+61,Graduation,Married,37716.0,188,4,Budget Browsers,0,0,0.151
+44,Graduation,Married,70617.0,1280,45,High-Value VIPs,0,0,0.3424
+39,PhD,Married,45503.0,170,54,Budget Browsers,0,0,0.2869
+39,Master,Single,46098.0,120,86,Budget Browsers,1,1,0.5868
+67,2n Cycle,Married,81044.0,1208,0,High-Value VIPs,0,0,0.3701
+58,Graduation,Divorced,26150.0,28,61,Budget Browsers,0,0,0.1627
+41,Master,Divorced,44051.0,171,20,Budget Browsers,1,1,0.6488
+44,Graduation,Divorced,64713.0,602,11,Mid-Tier Families,1,1,0.7396
+52,Master,Single,45183.0,315,33,Budget Browsers,0,1,0.7252
+36,Graduation,Divorced,71022.0,1453,30,Mid-Tier Families,0,0,0.4915
+41,2n Cycle,Married,43050.0,76,10,Budget Browsers,0,0,0.1704
+32,Graduation,Married,79908.0,1772,30,High-Value VIPs,0,1,0.8135
+57,Graduation,Together,21994.0,22,4,Budget Browsers,0,0,0.1476
+38,PhD,Single,42473.0,144,72,Budget Browsers,0,0,0.1147
+49,Graduation,Together,83003.0,1674,18,High-Value VIPs,1,1,0.8805
+45,Graduation,Together,23228.0,40,71,Budget Browsers,0,0,0.0649
+48,Graduation,Divorced,48877.0,144,27,Budget Browsers,0,0,0.1925
+31,Graduation,Together,28427.0,52,67,Budget Browsers,0,0,0.2051
+29,Graduation,Together,54006.0,581,42,Mid-Tier Families,0,1,0.6356
+47,Master,Divorced,81380.0,1893,51,High-Value VIPs,0,1,0.6798
+42,Graduation,Single,31907.0,449,75,Budget Browsers,0,0,0.2487
+39,Graduation,Together,59481.0,461,47,Mid-Tier Families,0,0,0.0208
+50,Graduation,Widow,85620.0,1600,68,High-Value VIPs,1,1,0.7455
+47,PhD,Single,40304.0,57,82,Budget Browsers,0,0,0.3768
+49,Master,Single,55250.0,903,49,Mid-Tier Families,0,1,0.5803
+30,PhD,Single,82733.0,1323,28,High-Value VIPs,1,1,0.9378
+43,Graduation,Single,22804.0,26,75,Budget Browsers,0,0,0.3619
+36,2n Cycle,Single,36975.0,33,50,Budget Browsers,0,0,0.2618
+54,PhD,Together,38201.0,268,19,Budget Browsers,0,0,0.4361
+48,Graduation,Widow,79946.0,1478,19,High-Value VIPs,0,1,0.9258
+66,PhD,Married,45579.0,183,10,Budget Browsers,0,0,0.306
+52,Graduation,Married,55759.0,854,84,Mid-Tier Families,0,0,0.2075
+64,PhD,Divorced,42873.0,269,11,Budget Browsers,0,1,0.8682
+55,Graduation,Widow,76320.0,932,49,High-Value VIPs,0,0,0.2155
+66,PhD,Married,61467.0,594,69,Mid-Tier Families,0,0,0.0303
+35,Graduation,Married,17688.0,11,82,Budget Browsers,0,0,0.16
+49,Graduation,Together,71613.0,776,26,High-Value VIPs,0,0,0.2098
+58,Graduation,Single,54252.0,264,25,Budget Browsers,0,1,0.5087
+62,Graduation,Married,50300.0,270,52,Mid-Tier Families,0,0,0.0044
+54,Master,Married,30522.0,326,6,Budget Browsers,0,0,0.1635
+42,Master,Single,46423.0,92,6,Budget Browsers,0,1,0.5793
+63,Graduation,Married,53790.0,542,86,Mid-Tier Families,0,0,0.003
+66,Graduation,Together,51315.0,222,45,Mid-Tier Families,0,0,0.0493
+60,Master,Together,60033.0,198,28,Mid-Tier Families,0,0,0.0339
+50,PhD,Married,45759.0,68,13,Budget Browsers,0,1,0.508
+44,Graduation,Married,28164.0,78,23,Budget Browsers,0,0,0.3928
+44,PhD,Together,82072.0,2018,67,High-Value VIPs,0,0,0.1585
+52,Graduation,Single,69627.0,861,35,Mid-Tier Families,0,0,0.2014
+42,Graduation,Single,44503.0,48,83,Budget Browsers,0,0,0.0369
+51,PhD,Widow,52278.0,1198,24,Mid-Tier Families,1,1,0.9554
+55,Graduation,Married,79823.0,1518,6,High-Value VIPs,0,0,0.4373
+28,PhD,Together,38197.0,40,86,Budget Browsers,0,0,0.1112
+42,PhD,Single,86857.0,2114,96,High-Value VIPs,1,1,0.8172
+58,Graduation,Single,91249.0,1676,84,High-Value VIPs,1,1,0.9332
+25,Graduation,Single,9255.0,22,91,Budget Browsers,0,0,0.1452
+37,Graduation,Married,41124.0,506,41,Budget Browsers,0,1,0.872
+34,Graduation,Married,77353.0,670,38,Mid-Tier Families,0,0,0.0874
+42,PhD,Married,62010.0,530,93,Mid-Tier Families,0,0,0.135
+44,PhD,Together,65968.0,495,12,Mid-Tier Families,0,0,0.1574
+55,Graduation,Together,87771.0,1957,61,High-Value VIPs,1,1,0.8085
+63,PhD,Widow,67680.0,606,8,Mid-Tier Families,0,1,0.7875
+19,2n Cycle,Single,80617.0,1435,42,High-Value VIPs,0,1,0.8611
+56,PhD,Single,71691.0,1192,0,High-Value VIPs,1,1,0.8984
+34,PhD,Married,30732.0,185,44,Budget Browsers,0,1,0.7118
+49,Master,Married,70053.0,1012,38,Mid-Tier Families,0,0,0.239
+33,PhD,Single,55005.0,47,82,Budget Browsers,0,1,0.5387
+51,Graduation,Together,77226.0,1138,29,High-Value VIPs,0,0,0.0739
+31,Graduation,Married,52224.5,19,11,Budget Browsers,0,1,0.5119
+35,Graduation,Married,72063.0,758,3,Mid-Tier Families,0,0,0.0894
+65,2n Cycle,Widow,74859.0,1565,63,High-Value VIPs,0,0,0.4558
+49,PhD,Divorced,57912.0,916,34,Mid-Tier Families,0,0,0.2499
+31,Graduation,Married,76630.0,1003,93,High-Value VIPs,0,0,0.0755
+56,PhD,Together,74250.0,1158,90,High-Value VIPs,0,0,0.3929
+63,Master,Married,27450.0,143,57,Budget Browsers,0,0,0.2758
+29,Graduation,Single,66503.0,401,30,Mid-Tier Families,0,1,0.8419
+49,2n Cycle,Married,46891.0,183,91,Budget Browsers,0,0,0.0071
+44,Graduation,Together,81205.0,2009,43,High-Value VIPs,1,1,0.5775
+19,Graduation,Single,71163.0,960,30,High-Value VIPs,0,0,0.315
+61,Graduation,Divorced,23272.0,46,29,Budget Browsers,0,0,0.2418
+49,PhD,Married,69969.0,1536,64,High-Value VIPs,1,0,0.487
+59,PhD,Married,59821.0,734,11,Mid-Tier Families,0,1,0.7842
+60,PhD,Single,74637.0,1650,73,High-Value VIPs,0,1,0.8374
+62,Graduation,Single,53700.0,694,94,Mid-Tier Families,0,0,0.2236
+43,PhD,Single,42767.0,131,53,Budget Browsers,0,1,0.8681
+56,Graduation,Married,72905.0,1515,52,High-Value VIPs,0,0,0.1716
+49,PhD,Single,40760.0,93,64,Budget Browsers,0,0,0.2171
+41,Graduation,Married,49094.0,502,6,Mid-Tier Families,0,1,0.643
+47,PhD,Married,59062.0,71,74,Budget Browsers,0,0,0.0636
+54,Graduation,Married,29315.0,48,55,Budget Browsers,0,0,0.0183
+60,PhD,Married,52869.0,172,40,Budget Browsers,1,0,0.4868
+61,Graduation,Together,41452.0,16,86,Budget Browsers,0,0,0.0373
+45,Graduation,Married,72460.0,1047,56,High-Value VIPs,0,0,0.1685
+56,Graduation,Married,65148.0,1115,9,Mid-Tier Families,0,1,0.7278

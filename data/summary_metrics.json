@@ -1,0 +1,53 @@
+{
+  "raw_rows": 2240,
+  "raw_cols": 22,
+  "clean_rows": 2050,
+  "clean_cols": 31,
+  "dups_removed": 182,
+  "missing_income_imputed": 24,
+  "pca_k80": 8,
+  "pca_k80_var": 80.75,
+  "pca_pc1_var": 36.48,
+  "pca_pc2_var": 11.88,
+  "overall_response_rate_pct": 15.17,
+  "avg_income": 52025.98,
+  "median_income": 51609.5,
+  "avg_spending": 606.05,
+  "median_spending": 396.0,
+  "model_comparison": [
+    {
+      "Model": "Majority Baseline",
+      "Accuracy": 0.8488,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0,
+      "ROC_AUC": 0.5
+    },
+    {
+      "Model": "Logistic Regression (Cleaned)",
+      "Accuracy": 0.778,
+      "Precision": 0.3858,
+      "Recall": 0.7903,
+      "F1": 0.5185,
+      "ROC_AUC": 0.8623
+    },
+    {
+      "Model": "Logistic Regression (PCA k=8)",
+      "Accuracy": 0.7341,
+      "Precision": 0.3285,
+      "Recall": 0.7258,
+      "F1": 0.4523,
+      "ROC_AUC": 0.8097
+    }
+  ],
+  "confusion_matrix": [
+    [
+      270,
+      78
+    ],
+    [
+      13,
+      49
+    ]
+  ]
+}
